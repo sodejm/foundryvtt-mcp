@@ -27,6 +27,8 @@
     "build": "tsc && chmod +x dist/index.js",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
+    "sbom:generate": "bun scripts/sbom.mjs",
+    "sbom:check": "bun scripts/sbom.mjs --check",
     "smoke": "node scripts/smoke-test.js",
     "smoke:dotenv": "node scripts/smoke-dotenv.js",
     "smoke:pack": "node scripts/smoke-pack.js",

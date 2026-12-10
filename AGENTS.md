@@ -34,6 +34,9 @@ actionable, and applicable regardless of the agent a contributor uses.
 - Run `bun run lint`, `bun run build`, and `bun run test` before proposing a
   change. Run `bun run smoke:dotenv` and `bun run test:workflow` when changing
   packaging, environment loading, or workflow behavior.
+- Run `bun run sbom:generate` after changing the Bun lockfile, a Bun patch, or
+  the package version. Commit `sbom.cdx.json` and run `bun run sbom:check`,
+  which the required `Build and Test` job runs on every pull request.
 - Read operations must work with both the Socket.IO and REST transports. Write
   operations must remain disabled unless `FOUNDRY_WRITE_ENABLED=true`.
 - Keep environment loading in the side-effect entrypoint described in
