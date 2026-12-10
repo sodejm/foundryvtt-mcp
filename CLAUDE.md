@@ -16,6 +16,7 @@ file adds Claude-specific architecture context and must remain consistent with i
 ## Essential Commands
 
 ```bash
+bun run sbom:check     # Verify the checked-in Bun dependency inventory
 bun run build          # Compile TypeScript
 bun run dev            # Development mode with hot reload
 bun run test           # Unit tests (Vitest)

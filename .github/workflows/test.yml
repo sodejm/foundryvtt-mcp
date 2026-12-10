@@ -18,6 +18,10 @@ jobs:
         with:
           bun-version: 1.4.2
       - run: bun install --frozen-lockfile
+      - name: Verify CycloneDX SBOM
+        run: |
+          bun test scripts/sbom.test.mjs
+          bun run sbom:check
       - run: bun run build
       - name: Unit tests and structured-read coverage
         run: bun run test:reads:coverage

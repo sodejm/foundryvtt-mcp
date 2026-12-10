@@ -1,0 +1,4229 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/foundryvtt-mcp@1.5.3",
+      "name": "foundryvtt-mcp",
+      "version": "1.5.3",
+      "purl": "pkg:npm/foundryvtt-mcp@1.5.3"
+    },
+    "properties": [
+      {
+        "name": "foundryvtt-mcp:bun:lockfile-sha256",
+        "value": "5d2f61147d214e25fe361d826851075135019a75b807995c8210339ea84ef8c5"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40babel/helper-string-parser@7.29.7",
+      "group": "@babel",
+      "name": "helper-string-parser",
+      "version": "7.29.7",
+      "purl": "pkg:npm/%40babel/helper-string-parser@7.29.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3dbe628cfad9f3d1831fcdb6dcbe143fc8ba400a56c6cd3845b3d02537960d5d3f91e476137e8c78a9f2afa2d899452fa91448f88bfced2b85d56e84ac837363"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40babel/helper-validator-identifier@7.29.7",
+      "group": "@babel",
+      "name": "helper-validator-identifier",
+      "version": "7.29.7",
+      "purl": "pkg:npm/%40babel/helper-validator-identifier@7.29.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9e8711a4463e7987f7dff0431a27e71887268a947231a980e7ebcdb0403ed1369f54ba3390b07a20dae4b4af6bf3af8a56fac5dff7435e79aca370d697ddf16"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40babel/parser@7.29.9",
+      "group": "@babel",
+      "name": "parser",
+      "version": "7.29.9",
+      "purl": "pkg:npm/%40babel/parser@7.29.9",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0a35eb3474e7bea055a8781d072b18def9364fcb692476f9fd131e1c9053c956bdc60ba0081d02253c7fde83bc455d904503f7f75456a41ec3ea12e39bc57db8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40babel/types@7.29.8",
+      "group": "@babel",
+      "name": "types",
+      "version": "7.29.8",
+      "purl": "pkg:npm/%40babel/types@7.29.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "563d6317770f7f183b3807e823b42754a2e820b966d8917da67547ad7f2ac7b0073226164fe343000ee30a194d8114b85932dcfdf0f59572e63e2c65ba3fb71a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40bcoe/v8-coverage@1.0.2",
+      "group": "@bcoe",
+      "name": "v8-coverage",
+      "version": "1.0.2",
+      "purl": "pkg:npm/%40bcoe/v8-coverage@1.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eb300193f10203f418482435346895c306d07ab50267e4d06e9eb843702099f36fbab1c7d23f13b576b5a9b4a15c0eaaaa4a408f85795bca4fea62ded6670ca8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/biome@2.6.8",
+      "group": "@biomejs",
+      "name": "biome",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/biome@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "92a65416f5fafda6103a6cdf44de4035c7cd4bdc0b1f86872d658ffdd40aca145956803aadd5accc0ec31ae8057313db322ce7532558cae91597e13164de0f40"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-android-arm64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-android-arm64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-android-arm64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5f824a3cb2bce647d44f0bae68e445a659c17c68ca929eb63ec16185c2fb17f4e996d73ba725287e396490c9e56592d6b227c597b2cd07c9e056bc09835ba8d5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-android-x64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-android-x64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-android-x64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0b71e4e3ce6f97e75e123e772b4f3e49861e94f20f91d4992f7a87b83df55e2faac9d55ae2adb37be682628d64de22465adbd6b631da1a40e1ed2dac5fac24f3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-darwin-arm64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-darwin-arm64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-darwin-arm64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0c7ca3f899d11dc9f861dbe98aa8131593182923c42cc09f16934d944baed4bf032931978735bbada23076c6e8d887bd9c296340b01091559093f9b0334b9e88"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-darwin-x64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-darwin-x64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-darwin-x64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4165943e3940d119e492062714b50766ef91ac373415d2b403ec043c0f9d10d409c2cb921cc1fcf65b299c0c3641459673d547c9f96e1b1d579a9e98d86662f1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-linux-arm64-musl@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-linux-arm64-musl",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-linux-arm64-musl@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "581f4f84e8ad5fe6d17341b7f863491a5bdb2a85a7dc9a01f73e04d382508b3202f5a3c243222fc2f586ed0647c70ea4db4162f9d1cb999d9f4849816bd1ea88"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:libc",
+          "value": "\"musl\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-linux-arm64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-linux-arm64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-linux-arm64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d018e29bc94ac27aef5d41e82389374dbe75063a222c4c039e8bc223c9d2ce493ac23ddd4a18ae023af1ebe5f41e37f87a3475b116604d08920c7969cbdbc1ef"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:libc",
+          "value": "\"glibc\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-linux-x64-musl@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-linux-x64-musl",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-linux-x64-musl@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eb8633a3e2787c493b29ff5232755d5710be6360367bf2fce904cff498c6439ee5b1d77210b2e96c170d331489820aded93d40bc84b0c12ace0299010070ea34"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:libc",
+          "value": "\"musl\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-linux-x64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-linux-x64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-linux-x64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5c8937a4b413e7a23a4ed8bebb40c5f05b523578c23133dbc554f37c9f5c4b6b7522654abeba95e5be761ae11a260ebfc2e897bf3d2c8df6f9b1a0784cf463cc"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:libc",
+          "value": "\"glibc\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-win32-arm64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-win32-arm64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-win32-arm64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7b38c2119cc7216136a5d87cddaef32d570001c0da11171372f7c0eee5a5c6acffd42b83c60b5f3b5f690e0f41e98638c0a6080ef601c36402327a88b214b09b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40biomejs/cli-win32-x64@2.6.8",
+      "group": "@biomejs",
+      "name": "cli-win32-x64",
+      "version": "2.6.8",
+      "purl": "pkg:npm/%40biomejs/cli-win32-x64@2.6.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "703e87bc673365488062c63cb364f1c578f600717311d3289af5497c48f33a304ce399c6a880df0696edbf0190cc308df17db228a93dbb58e70d98ac4f69f122"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/aix-ppc64@0.28.1",
+      "group": "@esbuild",
+      "name": "aix-ppc64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4af97bb6af24ff4f3ea7a0973e94634357ca5fed68747fc141b6f8f1f57a7e3dc258786ca083a863cef0d681d79b4a84a6420add97d5829d2179ddd7057cd731"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"aix\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ppc64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "android-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "df810611b088020a2c633ea0a0b728a57e8ca3b3721aff6d7f010cdbfec27b655c551939ebc892be788659c517232ef0103475c33a2573172b88556b59873006"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm@0.28.1",
+      "group": "@esbuild",
+      "name": "android-arm",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/android-arm@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d24d85d76f57762a354dd25fcc9f2ccb5438eef503d8d9f07618807fb76b50dd440537cf7f886c142b66320bbfea6f094b3b01ae59958ee74c050a8e7c6f2eb1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "android-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/android-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "75bc18ee5b523035ac45ab5c4690a7112e05fa29bcf0e094806663cb9dac842ec6a87444fdc625c4d6c1e19e14a49b30a5c738431776a04fee7ccd29eb520a9e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "darwin-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d96d691063b92f4c05db5d44fbb9500247970c1ec0e24b3f73ed92805ff453abf589124dd0c91af4c19a4d8410d7fbfd02b5da9420994e8a875072d6bab58dd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "darwin-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cdf77380af400813592c8fc2c874cec7cd52c8d6cce985e7eebc52817f7b563ca23e5f56d62e0a6b87e0284084a0508a1a9bc18f9a80ad62068108cec2482c91"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "freebsd-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c06d8403c10d744234aa191264c8dfaab758fb38826023cc9ad6638c8c0e9971639b2cc41e7f94531939a1ff9262c8ed7ecdd5a67942ed02f3488e6163face03"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"freebsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "freebsd-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8bb759f6f4209ef482ce2feb6025cd82d17f53e78a64d241ceedde4d06d18079cceed3528b32ce911140977ab355cfcea7fbb96241c76b8a5fff70ce607b612d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"freebsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c87b3ed2e73cfa7bc401f01fc6b59028ae6979237305ce0f7a070c3b4109da14fbd6e03bbc1f08860d9eefb4763fb486e6e6233db1e52cb9af7b82cb2d109fd2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-arm",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a955c1387412f9de58ef6d86c09cc952d38b957ee49b70ab68e686a2b985d690ed3ddd82fe5d521d13e08cbba72c67b9d5287961858a3050f25784b180c4184d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ia32@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-ia32",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "775cf866e3f46a3adfcff161193e2fbf6efcad7f0a9cf3c9c7c8b9f80b4aed361bc7d2def45d61cb3bab669904ca39066bd7541a1428c380b5366786beac4ddb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ia32\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-loong64@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-loong64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "339b118d4559ae49b53803d1ddd94e63336637e96864a1958b5554406af0baa2dc6d1eaa780cfe7da98c863012787dd854abd9cfecd3d63961fe4782dd18ff96"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-mips64el@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-mips64el",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "99139b0597878763b170114f584fc58f296446065d62e893477bda4e8ceab8218e1f5e223fda0de31e067bcd42a080d842b5e6231a45ba6241bb932d6699d025"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ppc64@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-ppc64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b2549c06c3006f71850dc76b0a02f066d3d84681f61ffca8bafd744226724639ac3f8f1fce7a2f796cad4a0088fd1d19714829734661214131e8b1edb3ccab7d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ppc64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-riscv64@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-riscv64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "930d28c24d68d061444d42725b48dcd06e18cecd011d99f424367c2514f4f3cbe32585fbefb040b357c31b1002faaf37d6a3acd834c2f7a98db06da8a5d7f2c9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-s390x@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-s390x",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fe50088d7f1a605441ca187a2f9ad8b4f10346a6bd75eff857f8ee39772d6b97eb8efcd73b8feca84b72cadb1ed20df3645b96bb97033743242f3daa4430f602"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"s390x\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "linux-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bbf6a73581769a654e103c0bb67435c0eaf7119f6c4cd18b5abb18198c075b3180dd28bce083a41d795b5930f5341fbdff595c9f079828ee78ba1c59c9d3737c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "netbsd-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a24b340d86cbc1632669a913b026feccbe04f9a1d154ba26f48259380b6131010f8909b27571e4ce2604b06611c74b8d57f22310a18057de352731f4da97e5ab"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"none\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "netbsd-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "69e2fa9409cdf3d1f3e373258751bc0116ac6eea18bd22130c4c74b478796fb8c99c772cb2a823cbd631e37d060e99826ba3b2acaa12d1a3518caba77518b31a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"none\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "openbsd-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3041497b90b747ca705dd679636d68a3a9bb78f892d1df695ae727f7d3bfc2fc896428682102ab403c4aac6796f05e7e4f4a244c77ac0260de8870d322ad15fd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"openbsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "openbsd-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8bf64b20e69f13467c708fd700d2408b1a092ffb910284b6c4e037adbd3137e28ad0ad7bedc300b10624cc7b41aed31700ab8073b1c681c5a267fb110b537183"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"openbsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openharmony-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "openharmony-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "81ef99ec45c536dd813b5a0032c569890f04c27755f62d715deac079320aec0b4fb376ca15740cee7951c4348850831eb9e47508d5f1ab3b4bcdd35e45e28126"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"none\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/sunos-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "sunos-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0448e0b440a42f7bd8f9269243a9f355f8802d4785c696b0ca9f0999fe4fb5885fd54838d0dd61fe1c6586db3e7f516f4af6ab12281dc52dc1952308d8f24b71"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"sunos\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-arm64@0.28.1",
+      "group": "@esbuild",
+      "name": "win32-arm64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "942bfd78afc7e992566c4edb8769f0e78099f4cda7ba907125c4ec764fd04275a47528ca1aec66987f3f196ae54f578c9997e7e1d19c0a346d7b7f7b5aa7d05c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-ia32@0.28.1",
+      "group": "@esbuild",
+      "name": "win32-ia32",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cef6ff981d9b482a093a9a0206060a2a95fa60cea624194151552d563e350e564954407aff408a9516313f9c169750b520b882a00539c19678ab53f7a9e4ba12"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ia32\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-x64@0.28.1",
+      "group": "@esbuild",
+      "name": "win32-x64",
+      "version": "0.28.1",
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6e6e0ca30aeff865cc969597fbe11c5f0fe22f2775a37f9b2640b60e4597615be0642a83fdb4a3f5cb59780302ddc2318234554760ee7da8aee183f1af9816d4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+      "group": "@gerrit0",
+      "name": "mini-shiki",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6c430e4651b472a763572084b94d1c0d06ce4565fe91809ea34915d656f11796ede2bed2203da5f5baacc4910cd339dd6b1a4e513eeb882c88544baaabf627c6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40hono/node-server@2.1.11",
+      "group": "@hono",
+      "name": "node-server",
+      "version": "2.1.11",
+      "purl": "pkg:npm/%40hono/node-server@2.1.11",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2b32b3f6f978befaf5be02c76a68fe839ba89dbae3e4dc0074edf2cce4ba71dd878c02d578e81381e64ec80ccdc5e8db91f38e3c872fb9ffd383c975a4414ba2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "group": "@isaacs",
+      "name": "nonrecursive-glob-match",
+      "version": "1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "18f9bf0dbbe4e512e68519f15c86bb9d3a4ad31b65e04d308f432c96cb8d889d45211394fb6fbd960502fdd805ec4cb84025a17c4b20c6294c44c09d1cf7c37f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/resolve-uri@3.1.2",
+      "group": "@jridgewell",
+      "name": "resolve-uri",
+      "version": "3.1.2",
+      "purl": "pkg:npm/%40jridgewell/resolve-uri@3.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6d12128022233f6d3fb5b5923d63048b9e1054f45913192e0fd9492fe508c542adc15240f305b54eb6f58ccb354455e8d42053359ff98690bd42f98a59da292b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/sourcemap-codec@1.5.5",
+      "group": "@jridgewell",
+      "name": "sourcemap-codec",
+      "version": "1.5.5",
+      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.5.5",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "71843ddf5d20aeac6e7966e5f96b885086a251a0dc8fb58eab97d58449633558117ce52163d7f2db34ef7e8a96b2779b87c4a5ef45527056c80af2672ca0743a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "group": "@jridgewell",
+      "name": "sourcemap-codec",
+      "version": "1.6.0",
+      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4fb8dffb9ce0b191f0349e25bd0eff69ecdbca4d27357fb32555a998703b558b04c7b6bbaabe5183921bb4916a920cdee58dacaeeab545463c43cdfb39dee217"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "group": "@jridgewell",
+      "name": "trace-mapping",
+      "version": "0.3.31",
+      "purl": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cf3351f9275048327373c8e869e3fc410a0242bf0db98c76748232b65d507811191c9f6e5ba85e6ecad881bcfc849c1441aa374d608cb667d5f0dbb5b7038b03"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
+      "group": "@modelcontextprotocol",
+      "name": "sdk",
+      "version": "1.32.2",
+      "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "496b15b47ff4bd42d2412b6867ac711f62b4f4b8bc7d7613302eb865ea2009da59dd74a2d5e08f381c95d4ea6e271b88dce7261e1a2c0d66328a2d3bb693ec2f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40playwright/test@1.65.1",
+      "group": "@playwright",
+      "name": "test",
+      "version": "1.65.1",
+      "purl": "pkg:npm/%40playwright/test@1.65.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cbe3422119b62ef638b255155af1a1d67ba327c445fe1122b08b2ada6b543e07500b82fbd356eae61646321ae97978c00afc2f3bdb63e5d26a86f33a4cff656f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-android-arm-eabi",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c77e42356fc03571b7844fc4669454f0c5d7d490cdf3a8416f6c0c180b65b64cfba5ce9cc608e9cb538c31f0e8b0e43eda15aa2246a0fdf1a893561a772f671b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-android-arm64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c70df1b640c0a483866b27a1a76f91cf8ce299f91a5fae6be2de3b8b2fb29900761b888908105f8f4a20560e63a6f8e99fc5169fffaaf6da6bc6579878da771f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"android\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-arm64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-darwin-arm64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "be8e98e507e9c7bff911a6a62308b45aa5b6fb37e2bac56284a6ad2efb4dd55155cb70f5dee11193fea064b5355221d12fa7c35ea8ff10b21e5511a7bdc4c4d6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-x64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-darwin-x64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0fed1019c6610734cdf36c1e3a7b12958ed5efe44c98fb85d4291bc72300184f3e6477948f26fbe99896981942bbffc041038dbf172a45bc194da8d92aa8ee3b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-freebsd-arm64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e879ef1c24fb7c3ca3e91d0f87b03ac7c7504bf4b7f0c0a54567832ea73431d7d69318e2bb51d20d8add3e1a9220bce34c80bfa675db6c96e8f9fb7e832ffd85"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"freebsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-x64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-freebsd-x64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2872e00b758a954616dd28452a79e8b190ce274c6383dce9edabb7b089b66ecfed181782da2a66bd187f37b24a8b4b7d51edb40b476912c862f1652e6e0f9c9c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"freebsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-arm-gnueabihf",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0d5e9f268c4461624ebda648b2893b2ab625d2d3ef81ae4e676caf28734d63293fdaba0c2ea4006c686befc110e58847a6784b2890f74b5585bac024994b95e6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-arm-musleabihf",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9902a8240cefb8eb3a17e4d9c9b40ee0639348c52eeefd16771124db892b43fb94c57a0f4ed1e3b9a52e3e6161b4170ce0ad289ecf27ac4dc9ca14ee085b53ff"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-arm64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5a18e3daaa2227af8e389306a6d4d86b3689be33899be88a1e95d03353f72f31a3b7b15ffbe4e9ee71f837c27f05403b47d2077c3cb1e032487e589fc276e620"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-arm64-musl",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e184cd1caa869e0e7eca266dde683bee79b2b827e635f5f87cf9b251aa4170893e05dc12c26096197394c615db0449051eda0de5ba0b8ffe4d38dfaee500bdb6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-loong64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "494de4365864a48e14aa551cd955cf18af68f3ce99b127867cc017d9b6b66fc0ca98c5eae002fb294ae449655b6fb92856ac78d58733c7a771e4f35aae022b10"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-loong64-musl",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ea50cb9798784d7a41d664dfdab4169c093f2dc5ebc7dbc17eefc34f94c83e1bcc85159a67933190873cbb8949026068ea49537b5cb05c8507163ca55b9d39b2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-ppc64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04ca3c6cec3c7af96ea7ff06f9c8f9c56b4fca9f77c4f772a12375e99cbdd10d906746584610ade99252c1bad1cc6f4702915a6e3c23da9db94d43c35ab873a9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ppc64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-ppc64-musl",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1342fc5f5759375fd1a61fb954f17a5e3d86ec926f3000955ed6a64c9203ad5238e18dcaf86f2041a30401abdba821936b5e889e9b6256b5fa78cea9989fbba8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ppc64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-riscv64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a1927f5876957c7522440b664c07a8dc371ebcdb15bc7f266efa1d8d9cbb0f940abc279f3b7ef54a2291a71a03702c41dcf4d14cb6b258192f98340a4dc5ffb3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-riscv64-musl",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0e16f287b8fd1726ccdd869381a1e65402f003c0245304cf71cc8243bf531bd00952c310aa03750c311936be3e4147f0896bcb0ee996e6f770ce879417e4cdc5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"none\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-s390x-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7097755f95e11c7965b646b2a73d547162c0f00728222d5a5a1b2f6960ec903d68cf678a0b2a67aaf4d0f3290c348d114a69bb3644dd4aa4920fbcccd316ba22"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"s390x\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-x64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0c064304741f1b6a10ba163b99ce88dffa81e0b5367d00a346fc5b0f077f25dbdbf5fca93f8209e2a9adbba94d8deb3a079df5008f1c83568a0b6762f7b6d4c4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-linux-x64-musl",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "711c6c13c735de664e877bcffb02c3c6940146b3870c818e5b20cbf774b2d066bccb9d797c1702da98d47c5c147b94fbb6abd3bd66c2a60d5444cfc05dd5885c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"linux\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openbsd-x64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-openbsd-x64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "41a59c220471a8475076126a5b80c972db07e870a6a39bc7c58d24ac7497e2332d3aa7f30be76a0c6b8733cedbbb81fc2417a26d6c7b8c5cfe87aff80bcc00e5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"openbsd\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-openharmony-arm64",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "01a5f04af522dd020fb6ba00530d6de721c6232a8a117c07e78594a1c168959869183aee25cb3c73ec4f343467e17890b12ecc1309d8b075b69743012c33245a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"none\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-win32-arm64-msvc",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eb92c028cfdb0160ea28d11e94795c1ef9b657e55f6fc0ba20d1714174470af695375ac97f0af836f74fe05cb351a2ea59f68219a69d7fa51b4e6f3125e61f12"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"arm64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-win32-ia32-msvc",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1043368328411793059c8eaf30a757d4b028b04eb6ed1181cc8a0631d2e5a0f6645eb50dd0292a82bd908bcf89df38a9ffc35556ba37fc58c1fad8e16548141c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"ia32\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-win32-x64-gnu",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "13911be47fc3a716a85c7fbe424bf6f1171425ba0ca2999d0d400b05ccef1cc7fb84d23168366ac18e652b5d942b504769c4a6beea681161aefa7f7ddd9d32d4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.60.3",
+      "group": "@rollup",
+      "name": "rollup-win32-x64-msvc",
+      "version": "4.60.3",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84fb7f6e02f9704f90a7efd33c706aa6d70080fce08f8ea63dc83fd7accd5266d09348fe98e11057ff8baaef1046d0d5dc493de50e85785213a6e865e8e4ec00"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"win32\""
+        },
+        {
+          "name": "foundryvtt-mcp:bun:cpu",
+          "value": "\"x64\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+      "group": "@shikijs",
+      "name": "engine-oniguruma",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d67588370297c4a28ba8f89b4f97f8a4014b7a3f68673413b1bcbcf78d8e4e5b09cce059d0c58a8b0cccb1dfa3873bbc60f08702cc069e737562d41f8ab2f7e6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40shikijs/langs@3.23.0",
+      "group": "@shikijs",
+      "name": "langs",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/langs@3.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d84a785b745ee5a075ffad914984089caf663371ec2de07dd5c1eace700932eca5aa3ccd54054232735644716d70d1d7b283516b23fdcf5aa3e12ab79cca985e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40shikijs/themes@3.23.0",
+      "group": "@shikijs",
+      "name": "themes",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/themes@3.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e6ac9261ad598004f5f0747fca910d2fd71448639e236c7ee08bd826ee0981525d8b39fa906e226b94358c310e8bb8136cde116ee62d9878745b779c70eae330"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40shikijs/types@3.23.0",
+      "group": "@shikijs",
+      "name": "types",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/types@3.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dc96791d73997d88ec612934c8fc01ae4ba9c9848ba40136e907341cb8218593464d983f48ac57208828c4ea6699e40fd114520c94e4d7fbcf7f0f6d6f0fa349"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40shikijs/vscode-textmate@10.0.2",
+      "group": "@shikijs",
+      "name": "vscode-textmate",
+      "version": "10.0.2",
+      "purl": "pkg:npm/%40shikijs/vscode-textmate@10.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f37c9e821676c718a7dcd8fccf534c77f342b9c6be82c617b30cb00f2e5b1efc2558bf2da53426cc6794b8777d142dc4fd204432fcc94705843b3e6019eb3d42"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40socket.io/component-emitter@3.1.2",
+      "group": "@socket.io",
+      "name": "component-emitter",
+      "version": "3.1.2",
+      "purl": "pkg:npm/%40socket.io/component-emitter@3.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f410b1170bdb1a0fd1b192bdb635ddf2ce147304743167854355c428841556f00627220d76ba8a31c4d1c8ba0af11b1ed468f32d5f5cc23595d6895745611754"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/chai@5.2.3",
+      "group": "@types",
+      "name": "chai",
+      "version": "5.2.3",
+      "purl": "pkg:npm/%40types/chai@5.2.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "330e79f28780f5f15bbfae7fcb8987b570ecf5b3e714c6402ff8f174f154a4e1c72175fdd667201076d2e4b6a1afea7064547c03b19095e456788e9c1850b650"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/deep-eql@4.0.2",
+      "group": "@types",
+      "name": "deep-eql",
+      "version": "4.0.2",
+      "purl": "pkg:npm/%40types/deep-eql@4.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "73d87d75554c8a030f7386f04ef0b9771aada8967040f78fb168cf96948e9e88dba2bea91aa764e78d657c0ec0a8542be6907505176ad23b98f5d6fcd41c3217"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.8",
+      "group": "@types",
+      "name": "estree",
+      "version": "1.0.8",
+      "purl": "pkg:npm/%40types/estree@1.0.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7561f31dad96a845c8fced44f4e8eba1c313289976992ac4a258752289abbfa53e26e3706875ec5f1f5b2eee601bb05458520dd2c90840943f2f5ac87b1e17eb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.9",
+      "group": "@types",
+      "name": "estree",
+      "version": "1.0.9",
+      "purl": "pkg:npm/%40types/estree@1.0.9",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1a174f832d5e978fc898fd395f4e54c38730dbf33ddc10949a712f599352b650b310a304e05924f98a680393a21cd426a12ec269f6fc5dadcfc9af26d50af37a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/hast@3.0.4",
+      "group": "@types",
+      "name": "hast",
+      "version": "3.0.4",
+      "purl": "pkg:npm/%40types/hast@3.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "58fb3e6db430e5a0a3fb1ea568d1962c7df0be21eda02bff3f7fa8b4185b3a12601bcaada5d00c9530b12edb13580ecb1f53a1fdb1421ec067d133d2e66df411"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/node@26.6.6",
+      "group": "@types",
+      "name": "node",
+      "version": "26.6.6",
+      "purl": "pkg:npm/%40types/node@26.6.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "333423fbc2b1dd7238d0e994004e90a21e7c64c36cb4d34cc27da77dddea5ac7deee70cd4aa24dcdeb389e3873e801f0ad21ce7df48bc1753ac9be3be10e1aa2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/unist@3.0.3",
+      "group": "@types",
+      "name": "unist",
+      "version": "3.0.3",
+      "purl": "pkg:npm/%40types/unist@3.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "928fe0205251bf5efb5e066c65c0709ea24de71fc689e9fca8d3a7d03e5b414ff303355ff59b7706571488baa157dcb801193419b4f7b675223cd8274d7cdcfd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40vitest/coverage-v8@5.1.1",
+      "group": "@vitest",
+      "name": "coverage-v8",
+      "version": "5.1.1",
+      "purl": "pkg:npm/%40vitest/coverage-v8@5.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c4be0d91b571fd4aaa0c769748ecaf07caac4a82d0f9d54d191f47d8187fe20810b6668f14d3d40bd81943029978f2ce43a583720c175673ee9455bd7821edd3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40vitest/istanbul-lib-coverage@2.1.1",
+      "group": "@vitest",
+      "name": "istanbul-lib-coverage",
+      "version": "2.1.1",
+      "purl": "pkg:npm/%40vitest/istanbul-lib-coverage@2.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a45f673071eec90cf2117764597ddde3012510a8f299f2f94c4a287de8099ff8cad968e64cb39c24a7c9eff63060661d6d97fc11baede150d4a013e24ee3bdce"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40vitest/istanbul-lib-report@2.1.1",
+      "group": "@vitest",
+      "name": "istanbul-lib-report",
+      "version": "2.1.1",
+      "purl": "pkg:npm/%40vitest/istanbul-lib-report@2.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "41b6bef0ea504006d6ae6ab7bb5a2587a8ea13fbf25b839825ee932ebad30695e18c985b63b3acebdc3256f31098d03ae0a26119de6743f73b9788a8f2d3c21d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40vitest/mocker@5.1.1",
+      "group": "@vitest",
+      "name": "mocker",
+      "version": "5.1.1",
+      "purl": "pkg:npm/%40vitest/mocker@5.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6f63a04c1e3edc899621569f5ca6b3257c0b2b043150d9e2c7a6f7c54bd44cc87b4725e5aedce8c5f66bf1a133f7390738c012e0ae65bb74ef156a2255e55342"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40vitest/spy@5.1.1",
+      "group": "@vitest",
+      "name": "spy",
+      "version": "5.1.1",
+      "purl": "pkg:npm/%40vitest/spy@5.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e8af02e9a9501b5fd873cfd9236da2252ec912cc4f755ceab6a0eafbfc4ce19d26195ca47a63158cb86a332feaebf207606de4283f21292c117a7fd977223dbd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/accepts@2.0.0",
+      "name": "accepts",
+      "version": "2.0.0",
+      "purl": "pkg:npm/accepts@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e5cbe0e82b4ac1f81d995a98d562225ca7374356e446a18b8bed96ffa6a8fba63b82efd10b046e021184ce1e41e0a96ccd2b932e0658baa16aa396c89a334a9e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/agent-base@6.0.2",
+      "name": "agent-base",
+      "version": "6.0.2",
+      "purl": "pkg:npm/agent-base@6.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "45937035c945efe312ffc6c383bd1a9a0df6772799199c620ee42667128b025423af78c6c8bc7ee0a924e7c50eec3d90760148402a2fb92b991129dee911ba5d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv-formats@3.0.1",
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "purl": "pkg:npm/ajv-formats@3.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f2252a979d04511fae51c7514371c3a9ae84572a3776870bf20e5627714d7169aeeb621b90652e7bfa44c8b056f1518a2ae7133e0a9e92ce1f214d43038ca8c1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@8.20.0",
+      "name": "ajv",
+      "version": "8.20.0",
+      "purl": "pkg:npm/ajv@8.20.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4e16e58be3a53a3fa230f60505505f2773a60809da4b2367e0cd6fcfd4fa1a46b926df5b6bf1c8479ea3a32eb9b58ea4c7f142179557341f35f58eff194ac118"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/argparse@2.0.1",
+      "name": "argparse",
+      "version": "2.0.1",
+      "purl": "pkg:npm/argparse@2.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f3ef56a9e6db173a57f4e47e59ae8edbd6ac22881e44ccdc1ad00835da4c1c7c80835d1fd3969215505b704a867ff3d7c35123019faadbf6c4060dc3beeacadd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/assertion-error@2.0.1",
+      "name": "assertion-error",
+      "version": "2.0.1",
+      "purl": "pkg:npm/assertion-error@2.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2338bc45071f7ea09e3558058a02a58b5b2c92521ba479c261ce809275c662807a82b26ac9e6f2ee3bf5d895108264c09c80e76dc935bb192c4f87733773d604"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ast-v8-to-istanbul@1.0.7",
+      "name": "ast-v8-to-istanbul",
+      "version": "1.0.7",
+      "purl": "pkg:npm/ast-v8-to-istanbul@1.0.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9052faf001ba6a377c7e0db8f33c0cf4642b516129efd82c9a3ba6df83845e3b38c87b943197d82b038b5bd18c981e2836f56b8fe1001b1b0fef27b6511f5494"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/asynckit@0.4.0",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "39e8bd387e2d461d18a94dc6c615fbf5d33f9b0560bdb64969235a464f9bb21923d12e5c7c772061a92b7818eb1f06ad5ca6f3f88a087582f1aca8a6d8c8d6d1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/axios@1.21.1",
+      "name": "axios",
+      "version": "1.21.1",
+      "purl": "pkg:npm/axios@1.21.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e9e23943f638bbf526f5d0e5b11a2ae69636af19d44eff8be0fa4b8ad9db93f8b88dbdccc4b6790ac379221dc8cac6de4582b8a51f8feea7ccb0e425f5fc3015"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/balanced-match@4.0.4",
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "purl": "pkg:npm/balanced-match@4.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04bae011c453c17da8ea01b118e08dc8cbc64a9df96287ee633c3d87520c4d198aaadb40659554ebb6dd6fd3ebdaf50703cfa3de2dad25f8cee82ebee26c864c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/body-parser@2.4.0",
+      "name": "body-parser",
+      "version": "2.4.0",
+      "purl": "pkg:npm/body-parser@2.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "21f93529c2ebc5a1add6871c41a81034534d3aa46dd4b16e7a11271c7cc1f19e9c460231454d5305a888b14882740fa0cb93cbed8d485f7d4334a9119b1b578d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/brace-expansion@5.0.12",
+      "name": "brace-expansion",
+      "version": "5.0.12",
+      "purl": "pkg:npm/brace-expansion@5.0.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "628bd0debce168b308ac38cd0cc90d4b4d6d79af77aa11211b9c72f1febe47497e770dca8bee6c0a822823de368ae2d94c75a881692d830543854d3d88d12299"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/bytes@3.1.2",
+      "name": "bytes",
+      "version": "3.1.2",
+      "purl": "pkg:npm/bytes@3.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fcd7fb4f2cd3c7a4b7c9124e6ce015efde7aafc72bdbe3a3f000b976df3048fdc1400a1e5f9f0da07c8253c3fccc690d5d2b634d28ba7f33ba174a4175c61b12"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "purl": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4a9d5a6e52748af0e44b38dc68977112e9cde7f5ef92c149dac30115fabac74af285057fd9bfcac057b6d5c329987b4f3928a3f0af7dff049fa04b9339b9ae31"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/call-bound@1.0.4",
+      "name": "call-bound",
+      "version": "1.0.4",
+      "purl": "pkg:npm/call-bound@1.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fb2b3df7b53dea9a382b1fc0069042aa103d12ec49690583420ef6f791f8841a61bf72198346e804abb0629b78617a7a319e4099942753fb72313951a5a49e8e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chai@6.3.0",
+      "name": "chai",
+      "version": "6.3.0",
+      "purl": "pkg:npm/chai@6.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5d602dc09e8e1cefad8f410a0acd18d946a69f23b1b1e65696d538c76536c21f20e008a0763c2fb548ef2cfdadaa403f6afc4712dcf135aa86abf6063707242a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/combined-stream@1.0.8",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1503783117ee25e1dfedc05b04c2455e12920eafb690002b06599106f72f144e410751d9297b5214048385d973f73398c3187c943767be630e7bffb971da0476"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/content-disposition@1.1.0",
+      "name": "content-disposition",
+      "version": "1.1.0",
+      "purl": "pkg:npm/content-disposition@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e634421fd67ff8344feeb92f63cdc1fb2188197f7a3987499b39e0aa7c364814b1a8214f774c36926dece626b0a465fc92b9f0486985d055b9361af41df6a2de"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/content-type@1.0.5",
+      "name": "content-type",
+      "version": "1.0.5",
+      "purl": "pkg:npm/content-type@1.0.5",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9d38ea7dc045122a4a7570afe180d05827e670b64a9bcd65745d29028a53bf2ac51956dc47a3ff54001de46ecdfb4b53afc42a894d2d15a743e852b836d27038"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/content-type@2.1.0",
+      "name": "content-type",
+      "version": "2.1.0",
+      "purl": "pkg:npm/content-type@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9a3ed43d71348daa9a3acba435945411f122d8070bec2fefc26c1c1d5d0ef7b78ed44d69c4166eca3959af1e6c79368d060d54ebea37e70a5adf941f71cfbb6a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cookie-signature@1.2.2",
+      "name": "cookie-signature",
+      "version": "1.2.2",
+      "purl": "pkg:npm/cookie-signature@1.2.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0fbeae53bdee9525eb0f5517178284d93331555c21b270a07c0c9383d93c3fa2866639572ab38b7b874940a2370718b9c237ac6681572561253560633d931b86"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cookie@0.7.2",
+      "name": "cookie",
+      "version": "0.7.2",
+      "purl": "pkg:npm/cookie@0.7.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ca48b95e72ae7fbe74979d2e193965b7a90a20b6389d0d5e34841ab685c40726797568272aa6e7aa64eb044e41e0dee5acc24a436cad58c8933b6a34bfa130ff"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cors@2.8.6",
+      "name": "cors",
+      "version": "2.8.6",
+      "purl": "pkg:npm/cors@2.8.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b49b590411c0eaf8c801a17a12721aaba95a0413fd6aafd8de8b9526311fa076d105c1c100761c321ff0f0b0eb9363ef20c32af209a8a5ae43e15f1199baf11b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.1",
+      "name": "cross-spawn",
+      "version": "7.1.1",
+      "purl": "pkg:npm/cross-spawn@7.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e42d5fe4424f93a319709411996adfbfc4f9568fbd1ff38865338976b4c06659900de31d999c4c403e881c9324be6176e7749a8db0ef27c507272df18e3f6dc8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "446c305a7c10be455f6af295b76d8518bc3ec5849dcc04709b4aeee83853540dee994e6165cdbc57790ee2cb6062bcab4e52e9baf808f468a28e5b408cd6dca8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/delayed-stream@1.0.0",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "672483ecd7fdd5a2c1d11c4be0a1ab28705797b11db350c098475ca156b05e72c3ed20e1a4d82db88236680920edaed04b8d63c4f499d7ba7855d1a730793731"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/depd@2.0.0",
+      "name": "depd",
+      "version": "2.0.0",
+      "purl": "pkg:npm/depd@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83b9c7e8fe9dc838a8268800006a6b1a90ad5489898693e4feba02cdd6f77c887ad7fb3f9cfb1f47aa27c8cc2408047f3a50b7c810b49444af52840402cb08af"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dotenv@18.0.10",
+      "name": "dotenv",
+      "version": "18.0.10",
+      "purl": "pkg:npm/dotenv@18.0.10",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f3d140035c5c8732b69b155676be45ff4ae57708ae797b3acc933ceab3bae84cde911d6205d89746d8721be9b91af9096851f70b62c44b36a64e48277662d3d8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dunder-proto@1.0.1",
+      "name": "dunder-proto",
+      "version": "1.0.1",
+      "purl": "pkg:npm/dunder-proto@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "28837f9c3241411717c3430b561644f62407986ebca80548060f42aa65188e64088608a3f54e4c16faea9142f915bb72cb366e39e3add3375e45ee1463b72df8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ee-first@1.1.1",
+      "name": "ee-first",
+      "version": "1.1.1",
+      "purl": "pkg:npm/ee-first@1.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "58cc26f4b851528f9651a44dfaf46e113a86f3d22066985548d91d16079beac4bf1383ab0c837bb78f0201ec121d773a0bc95e7c3f0a29faf9bd8eb56eb425a3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/encodeurl@2.0.0",
+      "name": "encodeurl",
+      "version": "2.0.0",
+      "purl": "pkg:npm/encodeurl@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4349fd1d18b89ba26e188575785966bc907b644571bbddc8accca232c182d25acc24c5b3460c7a586aaec9f4206556f7d6f8468179df98f34d5e6c673a4441ae"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/engine.io-client@6.6.4",
+      "name": "engine.io-client",
+      "version": "6.6.4",
+      "purl": "pkg:npm/engine.io-client@6.6.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fa48d4267646c337b0143c3de7508359cc23df9bcc35fd9f723ef141639cb6ad45da2d63903755bdd146f6433f0440a1ca6087dfa2a08e75b436c2f9f09611c7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/engine.io-parser@5.2.3",
+      "name": "engine.io-parser",
+      "version": "5.2.3",
+      "purl": "pkg:npm/engine.io-parser@5.2.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1ea0f7c9305f9c1c48adb9ccd43a03e8f72af0d1029e1f1de00b35420874cf91a0de345122a8a3babcb408bde086efde740ae9518898a90883510048b389e9dd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/entities@4.5.0",
+      "name": "entities",
+      "version": "4.5.0",
+      "purl": "pkg:npm/entities@4.5.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5748631f87463e1f40a39a74328458e8156ab700a3873eaf2392d3f00279e47fb883dff8bdb1f1d48e787d2d17b9c94b8431c0acf40288c8c3c6368bf1f3f187"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/entities@9.0.0",
+      "name": "entities",
+      "version": "9.0.0",
+      "purl": "pkg:npm/entities@9.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a0914d0c98379133f0003d5c367dbe5a652ae30168a34f67a5cdd875fd43ec40f8b264625abb0a9da2f1ca4ad35a0c8611cbac73cecfe5dc650257a897d92992"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-define-property@1.0.1",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "purl": "pkg:npm/es-define-property@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7b79d17e07d4678acd18bdb7da05205f4e90372c9ecf4e0a76316b17e2d34683979ab3a014a0e0e0109db235bc1274faf5ea9d606991a49c223d560dac2696de"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-errors@1.3.0",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "purl": "pkg:npm/es-errors@1.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "65fe47d8ac6ddb18d3bdb26f3f66562c4202c40ea3fa1026333225ca9cb8c5c060d6f2959f1f3d5b2d066d2fa47f9730095145cdd0858765d20853542d2e9cb3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-module-lexer@2.3.2",
+      "name": "es-module-lexer",
+      "version": "2.3.2",
+      "purl": "pkg:npm/es-module-lexer@2.3.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a681c6a4e4400688c926e72757d29b39abc44d6f250559e98645bbec4479fc1439173ee85d2a0235e93b207def4799d18ddb04cfddba89b1585fc2ad2d099dcb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-object-atoms@1.1.1",
+      "name": "es-object-atoms",
+      "version": "1.1.1",
+      "purl": "pkg:npm/es-object-atoms@1.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "146807da1f3328d8a6f658e3edd6a79053dc20220af42a796e6f9cda041261e3e1a5a1b9f9eb2b2ce0e2848a2b9fe3dee85189cd6857428b4fbfbde34da95d5c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-set-tostringtag@2.1.0",
+      "name": "es-set-tostringtag",
+      "version": "2.1.0",
+      "purl": "pkg:npm/es-set-tostringtag@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8fabd6cdfac655fc97c607be3b4c79b21e9cbf10288346bfe1175dd8adfacc2315e5e27effeb4e0278113bc70e0cc3566d545d5659866502f6612df247c6c850"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esbuild@0.28.1",
+      "name": "esbuild",
+      "version": "0.28.1",
+      "purl": "pkg:npm/esbuild@0.28.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1eb26bbd9bf96b2c41ccf7f0a613a837393338822589fce4d0a26b18ad9cf11e3e2caa4cb6960b41e51d8e7c235affcb665907da569993ee30efca62f7d0f857"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/escape-html@1.0.3",
+      "name": "escape-html",
+      "version": "1.0.3",
+      "purl": "pkg:npm/escape-html@1.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3624aea59e0e7ae1b0afaf251887b29bf92c219309a1d506392099fc54a74f172b7a46efaab81d53194938ca628da299563009ad6ac6b3fe89cbc38cbb28fda3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/estree-walker@3.0.3",
+      "name": "estree-walker",
+      "version": "3.0.3",
+      "purl": "pkg:npm/estree-walker@3.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ed150a7d781230c933b7a66e5e6a9aa4ebab2c63cf7e08fa97db9167b9511a896f934cb6ca871cdf92dd731282e4f419767d8332a8a8010d8da1672b4ca9a6ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/etag@1.8.1",
+      "name": "etag",
+      "version": "1.8.1",
+      "purl": "pkg:npm/etag@1.8.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6882f9171ee66b055adf4d1a976067104e2236fa35a844f12eb3c8fe8d392fbcfa828edf0b0d49e844266cae05989d804bb920545fca1195ae7c17dd0a531c3e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eventsource-parser@3.0.8",
+      "name": "eventsource-parser",
+      "version": "3.0.8",
+      "purl": "pkg:npm/eventsource-parser@3.0.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ef44161a4af8b27c6bd0e5cb456b052de4412113ee40ebede2cf10623994966964c9366446a4bb10355166dcd4dd38b20db5d2cda39e1745d42b2f0f721cee91"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eventsource@3.0.7",
+      "name": "eventsource",
+      "version": "3.0.7",
+      "purl": "pkg:npm/eventsource@3.0.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0914f5593cae4280fbef5196e7a5c464543f66849f5a27756a52860d832692ddb297c517ad5478a6ca6a58d11ca8abd523383a3c096d5a3c5c4923eb6e803888"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/expect-type@1.4.0",
+      "name": "expect-type",
+      "version": "1.4.0",
+      "purl": "pkg:npm/expect-type@1.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "29f61b9a9466d156cb8c4bd56bdc86c028bd188df8c6f8bb03f1d761640eeb90920f6bb731ccd4252bb05ca148c651ac801422cd5f6ae49f4d1e3e151b49fea4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express-rate-limit@8.5.1",
+      "name": "express-rate-limit",
+      "version": "8.5.1",
+      "purl": "pkg:npm/express-rate-limit@8.5.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e4ee8a626c89129b8f255e613535ca6c01d646aaf3caef8e237bd49d277691716e6c85691bb7b3a60c50cbbe99a3919066dad0060f3a845f8233f357f9c8a889"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express@5.2.1",
+      "name": "express",
+      "version": "5.2.1",
+      "purl": "pkg:npm/express@5.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8484b889d5966a2ebd35ecc8751b76c455687da1788fee8834ea4995538b0cef335c6a54544573218935d94522d89ce313358bdc8380c5c4ee6e0cfd3e8d325f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7f7a90f68432f63d808417bf1fd542f75c0b98a042094fe00ce9ca340606e61b303bb04b2a3d3d1dce4760dcfd70623efb19690c22200da8ad56cd3701347ce1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-uri@3.1.9",
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "purl": "pkg:npm/fast-uri@3.1.9",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "852ff45addd86b4e37a0a5ecd2c231acca4a4084d784c2c8ad500a2978b8828cc60bdbfb6115959d7219ce334f4ced3633d05dc4b096a8ad7245780dce257225"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0",
+      "purl": "pkg:npm/fdir@6.5.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/finalhandler@2.1.1",
+      "name": "finalhandler",
+      "version": "2.1.1",
+      "purl": "pkg:npm/finalhandler@2.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4bc2a866045937e6b9acdc2a4f195965e3e34ffe1c9e6d11395ef42de7511d9d29f2ef5f4480f484951942990a2f3ae8f0b7e60bcb31db76d8ead54dc6ff2940"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/follow-redirects@1.16.3",
+      "name": "follow-redirects",
+      "version": "1.16.3",
+      "purl": "pkg:npm/follow-redirects@1.16.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b68392a2a37a779d568dfd5a38525872856fd5a343f6b8ff0b08cb534573e34a03b92a560dac8278a7b82692f934bd16745be838e088dc1468ebd1da8636d1d4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/form-data@4.0.6",
+      "name": "form-data",
+      "version": "4.0.6",
+      "purl": "pkg:npm/form-data@4.0.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bca6ad021e129557e06eff98b66862463844309b18a6c1b5636acc42d47e49549bcadb120f5606cc321cac026674579cf3cbbff95a069b19e5fbcd202f5b5109"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/forwarded@0.2.0",
+      "name": "forwarded",
+      "version": "0.2.0",
+      "purl": "pkg:npm/forwarded@0.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6ee446d1fa41b511d24c238049eea10f6e7cb44b9b16844b6f864d03a3713151cdc3680e7301e8f70c9a6e5ccccce039cfdc40f4bd4a36393f36de8c4fd698a3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fresh@2.0.0",
+      "name": "fresh",
+      "version": "2.0.0",
+      "purl": "pkg:npm/fresh@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "471fd6c9c67ad0739aa8b2808ba70744a288ef3c566c9df53219ed9adc0ca1a4de17b5c51fd861069f2f21368c89d7e58d143a7985822a46932beca45491cfd8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:os",
+          "value": "\"darwin\""
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/function-bind@1.1.2",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "purl": "pkg:npm/function-bind@1.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ed71cdc47eea5fdc46e66230c6486e993a31fcc21135c3a00ebc56b0cb76a40af6dd61e9e8cad194dec50521690a9afea153b417be38894811f369c931f1b648"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/get-intrinsic@1.3.0",
+      "name": "get-intrinsic",
+      "version": "1.3.0",
+      "purl": "pkg:npm/get-intrinsic@1.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f5f4a349aa2cfdf448548a7ec5226513a95fc21112ecb36d29a08121a987b23af69dad418800493e8d263a38f3f062435116ab9823c6a9a89583999f8dbf7c09"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/get-proto@1.0.1",
+      "name": "get-proto",
+      "version": "1.0.1",
+      "purl": "pkg:npm/get-proto@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b1349f063a17069f3d26f20a21e7eac3b53608279bb1cef892263a6b0886a202ada1219b823604fc6ffe97db05dcc5853cd73d21ca0e0b83837ca1dfc459a9d2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/glob@14.0.6",
+      "name": "glob",
+      "version": "14.0.6",
+      "purl": "pkg:npm/glob@14.0.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3b05e354fdacbd8e44c8b63be557a4f7a0bca8ae3782aaede31b19faa4882dd9da12224f5e477ada671f512371fd3404ad045dbb9b8ce6417aeec7ce36b6a02b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/gopd@1.2.0",
+      "name": "gopd",
+      "version": "1.2.0",
+      "purl": "pkg:npm/gopd@1.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "65429187afe4505a0089302d4d83d9277870f70371c7e04804e8a39e51bd3e7ac9b027128ecd70cb20fabc9a5a62d827cc3aca6114aa7f738ee917daf77c6c46"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/has-symbols@1.1.0",
+      "name": "has-symbols",
+      "version": "1.1.0",
+      "purl": "pkg:npm/has-symbols@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d5c0cd77027625aa2199bdec8383a629a301c2e0b8f2c6278b91d4c360efb02f0b8c64cb2bd87e79bd57e91cae3877b8853d142c25baf22a26863528294aa53d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/has-tostringtag@1.0.2",
+      "name": "has-tostringtag",
+      "version": "1.0.2",
+      "purl": "pkg:npm/has-tostringtag@1.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "36a00307c5633c52ccd95d15bc751ec30c2cc3465605a21d828fa2787b4ade16ac2f3e2a78246361ca9f07a010ac182044aa69285f0be76fd5a9d56c3b8ec397"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hasown@2.0.3",
+      "name": "hasown",
+      "version": "2.0.3",
+      "purl": "pkg:npm/hasown@2.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7a3e0085f85f2f6436ce93262e8ed4d54bfdf8fca1219a6040b193d45f668881a6882248a0281299ccc576b73dee6593e24558ef6280f969e7849e698214af4a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hasown@2.0.4",
+      "name": "hasown",
+      "version": "2.0.4",
+      "purl": "pkg:npm/hasown@2.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4f651b7db044177db089ea5722c3254d6f7e743602eb0321fedfef600e2db8e30aa96cff9f7bebd4d152c508b23fece4da65eca0c03f8bfeea57a2cabadd6dd4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hono@4.13.21",
+      "name": "hono",
+      "version": "4.13.21",
+      "purl": "pkg:npm/hono@4.13.21",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "87d52c82ea9f564e248d4c0bbd0a473a639a2695b5d23cfd969f1bbca5146b4e30246fdf69b28506a5d9d3a0fa2c569e29066d5194557a0d207e44d312c5fb33"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/http-errors@2.0.1",
+      "name": "http-errors",
+      "version": "2.0.1",
+      "purl": "pkg:npm/http-errors@2.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e056d17405fe6d2766a3801416e4b458d88fcfc36016dfabf138603569a5ae3423b7543b651f7ecd395c7b6f39f71e0a497af022c69e4ea0e82909ad3fca4b99"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/https-proxy-agent@5.0.1",
+      "name": "https-proxy-agent",
+      "version": "5.0.1",
+      "purl": "pkg:npm/https-proxy-agent@5.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7457008e94d0160a0b3330b657053e0bf09b4bbb912f49569b10c84e6aa6ec2fbb17439d9a3eacf65e9a95973a0042d786b9e080cd827964971c639d5f662dc0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/husky@9.1.7",
+      "name": "husky",
+      "version": "9.1.7",
+      "purl": "pkg:npm/husky@9.1.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e60b39cad68d8c1ae1e4ec37cebbdd51463ed15c48b9654be22f62aede9fae257e06a7427e6575d4241358c8816161db5e1728f89d641df4ce52478f8420ef30"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/iconv-lite@0.7.2",
+      "name": "iconv-lite",
+      "version": "0.7.2",
+      "purl": "pkg:npm/iconv-lite@0.7.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8a6f438c40d0e79b3d7cbe04633380bf4c8caa6301499a7a1b456f1724cc3ca5b1892047523f4d5bfaaa2e65d4c17aeb33b02fa9295309fbea45bd1c33cc98ab"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/iconv-lite@0.7.3",
+      "name": "iconv-lite",
+      "version": "0.7.3",
+      "purl": "pkg:npm/iconv-lite@0.7.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "20a5e9bc8ce39c2f574c051b54170c7c64b410f6885ed5babfecebf91469fa1a942c4a68d28c196b1eb0c91c0f3896d66f38d8b29430bac4ec7d5af489f878b9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/inherits@2.0.4",
+      "name": "inherits",
+      "version": "2.0.4",
+      "purl": "pkg:npm/inherits@2.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "93fbc6697e3f6256b75b3c8c0af4d039761e207bea38ab67a8176ecd31e9ce9419cc0b2428c859d8af849c189233dcc64a820578ca572b16b8758799210a9ec1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ip-address@10.7.6",
+      "name": "ip-address",
+      "version": "10.7.6",
+      "purl": "pkg:npm/ip-address@10.7.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d342d890ce9bc882daf5e408c7aaa869708ce34c532dde7a019e2fc9a3d6dd84f26f8f556583e8e71b2202ae2db90e78187e11ee055d612709d41ec1efb3ee4e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ipaddr.js@1.9.1",
+      "name": "ipaddr.js",
+      "version": "1.9.1",
+      "purl": "pkg:npm/ipaddr.js@1.9.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d0a23feb4ef1a31493a07ec68cdd457d26cba14d3e6ed4e2723b1049642587f859ca437c2a998c7fbb98c0f5b747e6a467a47fc35f199574870585e26143cede"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/is-promise@4.0.0",
+      "name": "is-promise",
+      "version": "4.0.0",
+      "purl": "pkg:npm/is-promise@4.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "86fa6823a928ae124c9de8f6f3975283a9eed7e7babb1b3bcc6dc16009b96f2a83b2024d5b0c7333acfa8998808104784c9df42660533b0a99530dd69721f701"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/isexe@2.0.0",
+      "name": "isexe",
+      "version": "2.0.0",
+      "purl": "pkg:npm/isexe@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "447c4c2e9f659ca1c61d19e0f5016144231b600715a67ebdb2648672addfdfac638155564e18f8aaa2db4cb96aed2b23f01f9f210d44b8210623694ab3241e23"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jose@6.2.3",
+      "name": "jose",
+      "version": "6.2.3",
+      "purl": "pkg:npm/jose@6.2.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "61854322740a1497d1ff16b7a2351397c7362a84f088bd51e5683d602c9dc07d31d01f60adbce58391c2ee63230ad5098db43f627184648848e6d0a07d36f81f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/js-tokens@10.0.0",
+      "name": "js-tokens",
+      "version": "10.0.0",
+      "purl": "pkg:npm/js-tokens@10.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94cfd40734267c9468f400576cf59e9a2bdd096f15d86f051da1ddca941a232e76dec9d48e88345bbd5ac965d38e247e8b178cc951cdd977299d377f9623e0fd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-traverse@1.0.0",
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "purl": "pkg:npm/json-schema-traverse@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "34cf3f3fd9f75e35e12199f594b86415a0024ce5114178d6855e0103f4673aff31be0aadaa9017f483b89914314b1d51968e2dab37aa6f4b0e96bb9a3b2dddba"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-typed@8.0.2",
+      "name": "json-schema-typed",
+      "version": "8.0.2",
+      "purl": "pkg:npm/json-schema-typed@8.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7d08685dd72f737576f31ec2ec132ce0fe7e90d96051445eda39944f54fffe8051303aeacb540f7a52629b0646a3b1e0f553d5dc4415e419eae216c5cb6bdeb4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/linkify-it@5.0.2",
+      "name": "linkify-it",
+      "version": "5.0.2",
+      "purl": "pkg:npm/linkify-it@5.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "38d4e6da308c0156638106bf172d6449c5ecb8ea05e4d3d3b28141744d4a548676bc087fafdf81aa8fb48c83420589dabd33d0673dfc43315399eefd10da0ddd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lint-staged@17.6.2",
+      "name": "lint-staged",
+      "version": "17.6.2",
+      "purl": "pkg:npm/lint-staged@17.6.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "73f25a5da5e695eb9b98a530c29e0e01cab9e5157d6771d350d76a76a3e1dacaed98ff4e7f76dc47aa34d06a160d4c9efbd26132ea1892162a0153c839929cb3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lru-cache@11.3.6",
+      "name": "lru-cache",
+      "version": "11.3.6",
+      "purl": "pkg:npm/lru-cache@11.3.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "19ffcaa0bdc2fcc948ec1b743c623d23e4de4c2fc8eabfdcb14e7c37805235ce25a692c178ab0e7456242be757d0004350c24d7c21d3c8fa73c303b6d40c1ddc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lunr@2.3.9",
+      "name": "lunr",
+      "version": "2.3.9",
+      "purl": "pkg:npm/lunr@2.3.9",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cd35370da65a17746df6b84ddee04c1900f7743dbfbc542a9ef6420efe1d97988ecead88650a93c6ef74af813927e9cfef42778a5a950ab6e1a3679669e5bc3b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/magic-string@1.4.5",
+      "name": "magic-string",
+      "version": "1.4.5",
+      "purl": "pkg:npm/magic-string@1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a0b2c2dbe62f4147c06bebf1a2e7c4ff273589c6fceccf625c846a02847fd84844ffc71bdd217ff868b4736072d41fb9573d9edaf42d52f1e2bb5fbadd99e1fb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/magicast@0.5.5",
+      "name": "magicast",
+      "version": "0.5.5",
+      "purl": "pkg:npm/magicast@0.5.5",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "52271d5cdf3343724797156afb6f1a7cc5cfaf5cfb58d63afbb1099f34dd41691302530b1797cd0822b1247050c0668d191d75e7cd44890990cf1ef7f8cbeccc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/markdown-it@14.3.3",
+      "name": "markdown-it",
+      "version": "14.3.3",
+      "purl": "pkg:npm/markdown-it@14.3.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2fffed0c09234e324253aa4151205382cdca83822755a66e519a20fdbe95d7650a85c0d0ed2efcf3bee26db09a9d1131c0fb983f50990fb19dd9dc52cb519746"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/math-intrinsics@1.1.0",
+      "name": "math-intrinsics",
+      "version": "1.1.0",
+      "purl": "pkg:npm/math-intrinsics@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fc85ed6f0124e474cfc84c32297ea11a4617c4cf676e3eb807e8a55499c2fd1e81d291f91b85776f4a556cbec3063e2d921040a696d05257fa17a5e5f4b1eed6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mdurl@2.1.0",
+      "name": "mdurl",
+      "version": "2.1.0",
+      "purl": "pkg:npm/mdurl@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d7e1c168ec74ce2fdd41686df2b36ff4c61ff6aaa9a8bfe4c48d215c8994e98e78ef333a4a78bc05089bb7b89f80c718b50838d5aa3722f77a72748cf3a8a7a6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/media-typer@1.1.0",
+      "name": "media-typer",
+      "version": "1.1.0",
+      "purl": "pkg:npm/media-typer@1.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6a2b27ac33f818d7b4e9470a1675796df30d3c1530e23b0b19a5b059f9c7defd361a706e5d7d8c0959f945bad6a348f7a5ccd48a561b96aedf43b370dade572b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/merge-descriptors@2.0.0",
+      "name": "merge-descriptors",
+      "version": "2.0.0",
+      "purl": "pkg:npm/merge-descriptors@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4a7937d785796b214b869ddf914444b9be96b6305f3dd08f6352e7f3ff26ba7b8bba2621b000600555aca33006f8c58c6d512f71d7296e2f51ef0c36da5f50de"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-db@1.52.0",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b0f538b95edd625bed589c70c311c3d0fba285536213b4f201b439496c43081f66518bce82ba103b061040e28f27c0886c4fb51135653a82b5502da7537818be"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-db@1.54.0",
+      "name": "mime-db",
+      "version": "1.54.0",
+      "purl": "pkg:npm/mime-db@1.54.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "694e4426e20dd960de982700a76bc505fa7f9b810085626750d492c348b1b3bfe45db77a3e0eb8126c0990d745841f1a5add6c1f60935eb2f1a3f880195de83d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-types@2.1.35",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "64363e6cf9b9cd34c5f98a42ac053d9cad148080983d3d10b53d4d65616fe2cfbe4cd91c815693d20ebee11dae238323423cf2b07075cf1b962f9d21cda7978b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-types@3.0.2",
+      "name": "mime-types",
+      "version": "3.0.2",
+      "purl": "pkg:npm/mime-types@3.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2db833764d21e23ba843d7c22975b86f2d1426a8fe9ce3ab23d309d6c4a3e2723c688d9ea35aa6bd01227b8543d6096c4b6e749f5e4bb16b18b42ba0892b52e4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minimatch@11.0.9",
+      "name": "minimatch",
+      "version": "11.0.9",
+      "purl": "pkg:npm/minimatch@11.0.9",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2821647f28ea7ab3654acb6396120635720a64603fe8ee15e1196167e0ecafadb548f3f0d26ce5ca913d0fd64ea0f89579f1c80fe8fbfd7b8c325a9f0ff17ad1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minipass@7.1.3",
+      "name": "minipass",
+      "version": "7.1.3",
+      "purl": "pkg:npm/minipass@7.1.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b44047a839c8a0cff5ad7304d738246bd83a43695ca029311cbb9cece0c9e41c5b3f977873667970682d5c092ee7ddb4d02c7b762b874ce61f4810fc9fa9a6f0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e85973b9b4cb646dc9d9afcd542025784863ceae68c601f268253dc985ef70bb2fa1568726afece715c8ebf5d73fab73ed1f7100eb479d23bfb57b45dd645394"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.18",
+      "name": "nanoid",
+      "version": "3.3.18",
+      "purl": "pkg:npm/nanoid@3.3.18",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0d38383096c631691f8ba55915d36ddbf71a31b432e0ebbe3a9fe1250bc611672755fa00d5003ec7344a033c3d8c3ebe19538e798aff98872e0d276e83a17afb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/negotiator@1.0.0",
+      "name": "negotiator",
+      "version": "1.0.0",
+      "purl": "pkg:npm/negotiator@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f0e7ecfc051087c31a11cae5ab9c4e5f4090f72a53179765efc9a394c35f38ad3c7f3a604c741140f07170f944b48c34c91a70b3e668ff7afee5645bcbbbb71a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/object-assign@4.1.1",
+      "name": "object-assign",
+      "version": "4.1.1",
+      "purl": "pkg:npm/object-assign@4.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ac98134279149c7d6c170f324fa552537cc3dec5a6bbab19848b1e63c557f8646edcfe85ec5bbe24d0e85df9251256cb2529dcdc55101d57b8714e618fe05c52"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/object-inspect@1.13.4",
+      "name": "object-inspect",
+      "version": "1.13.4",
+      "purl": "pkg:npm/object-inspect@1.13.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5baee22e5e09d845c41936df78709f7eb8c37e2b6f2c0360d14957df01545124f1f762974457a0307515812a84fb0be101b8b85aa8c683d733cac4d5d84a5b7b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/obug@3.0.0",
+      "name": "obug",
+      "version": "3.0.0",
+      "purl": "pkg:npm/obug@3.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e6fbc1e7e5bb78fbfea77baac62f91716d570332d6d3f871b77ff85f82dce2a1ee7733a1981881c0e63a0d1a1be169da9c0106bcd70b8c5f8a34eb9fad4a0443"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/on-finished@2.4.1",
+      "name": "on-finished",
+      "version": "2.4.1",
+      "purl": "pkg:npm/on-finished@2.4.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a15973920dc4340842936cddbfb209c1dfd0503e33d91c51c2991c198f29b0255c09864dab8c189d55802c733e6ebb6e26378f5a2605fc2966b83afc0a1e7e92"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/once@1.4.0",
+      "name": "once",
+      "version": "1.4.0",
+      "purl": "pkg:npm/once@1.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94d689808fb643951140191c7042874d038f697754c67659125413658d0c15402e684a9ed44f8dcaf81dcff688c8d8ba67d3333b976fd47f27e7cfc610ba77fb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/package-json-from-dist@1.0.1",
+      "name": "package-json-from-dist",
+      "version": "1.0.1",
+      "purl": "pkg:npm/package-json-from-dist@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5046484b7fdbcb8382f2f2f73f67535d1113a5e6cb236362239bc8ae3683ff952dae4157fed35bc234d2440182ffeec2028da921c05a4605a670104772c68223"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parse5@8.1.1",
+      "name": "parse5",
+      "version": "8.1.1",
+      "purl": "pkg:npm/parse5@8.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "11c47fe960dc53b6f6377bd04b12802c293d9571ad50c4315e2a34d3c38430113491abeeffb24b7c111e14fce2e379cca950d26c49f74022be04c09cf733bfff"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parseurl@1.3.3",
+      "name": "parseurl",
+      "version": "1.3.3",
+      "purl": "pkg:npm/parseurl@1.3.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0a2c9e3b1153fc96723799b4cfd3df5f0e1208127a4b2833d43a65d30aa39610c418604fd469ec51510bd29eb78681b57dc8f77c7ca75e2f4d60ee2758e2fea9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-key@3.1.1",
+      "name": "path-key",
+      "version": "3.1.1",
+      "purl": "pkg:npm/path-key@3.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a2399e374a9dfb2d23b3312da18e3caf43deab97703049089423aee90e5fe3595f92cc17b8ab58ae18284e92e7c887079b6e1486ac7ee53aa6d889d2c0b844e9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-scurry@3.0.0",
+      "name": "path-scurry",
+      "version": "3.0.0",
+      "purl": "pkg:npm/path-scurry@3.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d694db42a1f5c08c0c8bf7a5790e657854d30a4cc5b0f7205cd8f0380f181865bf5b8fe41d3dddb2c13b67a347fb3baa34b3b3381d2e683eb5ca5edc01c56182"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-to-regexp@8.4.2",
+      "name": "path-to-regexp",
+      "version": "8.4.2",
+      "purl": "pkg:npm/path-to-regexp@8.4.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9172e21d3faf4d3e6e2a6c008af9a0e8808e42043322d6329ed2bcb9ad2409cfc2552ec0bb8d5f17a622631912cba25dcdf91e6284661cacf2d39e8ea901d04"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picomatch@4.0.4",
+      "name": "picomatch",
+      "version": "4.0.4",
+      "purl": "pkg:npm/picomatch@4.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "40ff3c0402af31a9bfdcdc47eaf8f6a36d51e8c8f165401dea7970012fe99c6bcdf4854ba1c2c7c46608cc5860e9f510fb9b61e8fe1dbf8796f635f70d2223ec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pkce-challenge@5.0.1",
+      "name": "pkce-challenge",
+      "version": "5.0.1",
+      "purl": "pkg:npm/pkce-challenge@5.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c10d1bfd6e05af4d6ab691e5a92aaca5c8f712106f8a6b1d8742a51e11fc1d166732c11ad1e6b67d350b397392f5c710af7a26f86706464e1efa2b2b65657ca9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/playwright-core@1.65.1",
+      "name": "playwright-core",
+      "version": "1.65.1",
+      "purl": "pkg:npm/playwright-core@1.65.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "86a3e9cfb6e548c3f1595768784d728814b35ec2a254e77693e9230af994cb00f618f3b60ddf477dc5a7abd34dd061db3590c5819f497c116bf97e7f04ba34ab"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/playwright@1.65.1",
+      "name": "playwright",
+      "version": "1.65.1",
+      "purl": "pkg:npm/playwright@1.65.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bc9d45ba83ab37038a1d421512f4adde34f52fec238c3a7087022cb4ab5fbd387c5c81b8146e1b205baf35d3318bcd4b19f02152051995e54568e2d8e1121453"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@8.5.26",
+      "name": "postcss",
+      "version": "8.5.26",
+      "purl": "pkg:npm/postcss@8.5.26",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bbcd8def82c5cc6f1c6be743f29b8f9e99535e8187e1f4cfa551ae21bb77e86deabcd964bdf0f49440194b16a5cb7297f134bf2f503582c0849af2a605c55b91"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/proxy-addr@2.0.8",
+      "name": "proxy-addr",
+      "version": "2.0.8",
+      "purl": "pkg:npm/proxy-addr@2.0.8",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e679f1d321b2554718eadf519d6700456b704fd1750fc3bdaedd3c86d3ef9dde3d5b522066d98b921bbd59f333423d5c1718c720ee9ca279d43555b993b015c9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/proxy-from-env@2.1.0",
+      "name": "proxy-from-env",
+      "version": "2.1.0",
+      "purl": "pkg:npm/proxy-from-env@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "709fa81d35b554011af1c26c96099466b73eb2344a8002a5dd9cac7baf8f577f2165efd5e99d784db0ae5dc6a7f45f60865cf842b16bd9cf764cd17cd949181c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/punycode.js@2.3.1",
+      "name": "punycode.js",
+      "version": "2.3.1",
+      "purl": "pkg:npm/punycode.js@2.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bb11481d4d189476210d0b55e11f49e9ae7648bc76f010a34fee227a1ec819b83054958efa49b8df5738c9195111402c026b7fb8c8d05324073443dfd0cdfd08"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/qs@6.17.1",
+      "name": "qs",
+      "version": "6.17.1",
+      "purl": "pkg:npm/qs@6.17.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8dddc23a468a5601945be647c841c21bd6c7ed1a1a6a25ae320cec2018d43158cb01a5865a9a14015c258d5bc11f146eff6a841e769d2c666b92eb585013d024"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/range-parser@1.2.1",
+      "name": "range-parser",
+      "version": "1.2.1",
+      "purl": "pkg:npm/range-parser@1.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1eb82cc7ea2baa8ca09e68456ca68713a736f7a27e1d30105e8c4417a80dba944e9a6189468cb37c6ddc700bdea8206bc2bff6cb143905577f1939796a03b04a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/raw-body@3.0.2",
+      "name": "raw-body",
+      "version": "3.0.2",
+      "purl": "pkg:npm/raw-body@3.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2b9cd08c3965c5691fed9e7125d574fc1d164cdab1eafc46ef4cc9138374901b382e8be6118589cd01b10bd6d2f5100abb76e0338d25adde73a0b275d8c43904"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/require-from-string@2.0.2",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "purl": "pkg:npm/require-from-string@2.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5dfd2759ee91b1ece214cbbe029f5b8a251b9a996ae92f7fa7eef0ed85cffc904786b5030d48706bebc0372b9bbaa7d9593bde53ffc36151ac0c6ed128bfef13"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rimraf@6.1.4",
+      "name": "rimraf",
+      "version": "6.1.4",
+      "purl": "pkg:npm/rimraf@6.1.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "164deb7900d53d950c6c49bb670c73d3705640c5b75796ee4a4f5a53c39c913acef00d6742d6eabd8b006a7b4635eae6c2c22c5dcb8e06a7282771ee3042dcb7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rollup@4.60.3",
+      "name": "rollup",
+      "version": "4.60.3",
+      "purl": "pkg:npm/rollup@4.60.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a4040af476a513ce104a6e0fa3712658864f7771678e44a156488c973d62962816624590ef01d87753c5fd3ed06794d5483eae493a27e6005531233825f055f8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/router@2.2.0",
+      "name": "router",
+      "version": "2.2.0",
+      "purl": "pkg:npm/router@2.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9cb4eb50a9b653288beeb9616a9bbf665e3917036091919a0a965b2076a30d883094908eccb4a4f9c20f027b04a95f79e468c82c99ca6dd402d6754fcfe80061"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/safer-buffer@2.1.2",
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "purl": "pkg:npm/safer-buffer@2.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "619a372bcd920fb462ca2d04d4440fa232f3ee4a5ea6749023d2323db1c78355d75debdbe5d248eeda72376003c467106c71bbbdcc911e4d1c6f0a9c42b894b6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/send@1.2.1",
+      "name": "send",
+      "version": "1.2.1",
+      "purl": "pkg:npm/send@1.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d609d97fb0c572821c6a34e34f08f0b838f3bb3e0f3dc6364ad28f96c180435f981f6d08455ac169749699d8e8c1327abbc45cd353e860e1875df3f599871935"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/serve-static@2.2.1",
+      "name": "serve-static",
+      "version": "2.2.1",
+      "purl": "pkg:npm/serve-static@2.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c515c19f4a4fa904d54220bcc3242b2acd8c3a55f6e334343ce19a8f492e96dbe8382b2d050339caf3a1015494c0e32342d4efb0f5a83421df3c6c1a6902614f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/setprototypeof@1.2.0",
+      "name": "setprototypeof",
+      "version": "1.2.0",
+      "purl": "pkg:npm/setprototypeof@1.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1392c35fb5aba7ce4a8a5e5b859bf8ea3f2339e6e82aae4932660cde05467461fcc45a4f59750cb0dae53830ab928c4c11e362fd7648c2e46f6385cdc18309a7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-command@2.0.0",
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "907c6bdb366962d766acdd6a0e3aeb5ff675ad1d641bc0f1fa09292b51b87979af5ecc26704d614d6056614ce5ada630d7fc99a7a62e0d8efb62dbdb3747660c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-regex@3.0.0",
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "efef9d161b5cc77df9dee05aabc0c347836ec417ad0730bb6503a19934089c711de9b4ab5dd884cb30af1b4ed9e3851874b4a1594c97b7933fca1cfc7a471bd4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-list@1.0.1",
+      "name": "side-channel-list",
+      "version": "1.0.1",
+      "purl": "pkg:npm/side-channel-list@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9a39ffd1b8bfa145118dce5797b21a5a2fce24926e9aea0915025f0c3c8ee3afa1056b1f69533ae53047ab67a864187397d11c8713a28e991b442f12541414d3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-map@1.0.1",
+      "name": "side-channel-map",
+      "version": "1.0.1",
+      "purl": "pkg:npm/side-channel-map@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5428c235f80cb1bcb7b53768d369db8ed33f7b0adaea33c79a94e17a7913621f291bdb9c67fd4ff12a38bb814605e93f063a4e56c0c23282c0fe2b8128815744"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-weakmap@1.0.2",
+      "name": "side-channel-weakmap",
+      "version": "1.0.2",
+      "purl": "pkg:npm/side-channel-weakmap@1.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "58f4bf1ef1d04d89c78ac2e8f4c72a0473899361641cefed969be5772ae77a6e1a790a7885a8b7832b61b3083aa74d684a84e5e7cadca621408c5d9baf6024d8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel@1.1.1",
+      "name": "side-channel",
+      "version": "1.1.1",
+      "purl": "pkg:npm/side-channel@1.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eb1e9d2bacc97694f3178b1078d631c2dbc1cdfe848381ad95eb12f781cebd3b9d51ec8ad965c06887e60e0b32b2562b441785225b22e78018b05194ba19afad"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/socket.io-client@4.8.4",
+      "name": "socket.io-client",
+      "version": "4.8.4",
+      "purl": "pkg:npm/socket.io-client@4.8.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ef08ca02f55760e26c6e65209166e784f0f86c5a64aab511d3ef973a3a46166a83aaca95d4223ddd54eb69e1312f1a63c44aab5a016849166ed628632d67e400"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/socket.io-parser@4.2.7",
+      "name": "socket.io-parser",
+      "version": "4.2.7",
+      "purl": "pkg:npm/socket.io-parser@4.2.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "207fe249e3bd4fa833d4a90595e1835a41bd377765e235d5614b4c848a87d7431dd2db4c7abf2750d5a23f50cab8daf26c3db106b8b12c97420bd27a102a1892"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-js@1.2.2",
+      "name": "source-map-js",
+      "version": "1.2.2",
+      "purl": "pkg:npm/source-map-js@1.2.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2868fff18e37c77e5a6550edb7e27898ad61a0b18750b3187d290e0c93508cd0c2de85b53ea3e8c4cc28d292d4b1633f5041b338dfcdc5e1f2c047cd5cd3f757"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/statuses@2.0.2",
+      "name": "statuses",
+      "version": "2.0.2",
+      "purl": "pkg:npm/statuses@2.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0ef132e795770c1eee927468fb888e193e5f3f5b2547cc10a2155d9278a064f32932cb5a289416870898040089137525da94e70138a18416274616501c606247"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/std-env@4.3.0",
+      "name": "std-env",
+      "version": "4.3.0",
+      "purl": "pkg:npm/std-env@4.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3ad53f1204359089b92b0a90a410ba644317ad946e8b5d70f3381f4d6a7c71d3bd07c39a3ec6c0f1b4c73b63fe1cda3556551318c541c0f87276eea9a1e5e26a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/string-argv@0.4.0",
+      "name": "string-argv",
+      "version": "0.4.0",
+      "purl": "pkg:npm/string-argv@0.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "50eb5a92c27748adca2c76dada2f48dbb7efb9935f0652260cfe702ac08ec420cc443371962a427bcae69d401a0e9aa543ddeea670344b3176a635a1b6da3348"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinybench@6.2.5",
+      "name": "tinybench",
+      "version": "6.2.5",
+      "purl": "pkg:npm/tinybench@6.2.5",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6fff0644c76763872a91f08bc9a1694c622fd6ac1f8b7a13d2659a7a9c13fbee99fd9ad87a135f659d890ca54b28684da04912dc8201d442ed093d174b90ed38"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyexec@1.3.1",
+      "name": "tinyexec",
+      "version": "1.3.1",
+      "purl": "pkg:npm/tinyexec@1.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "182bc1ddaa32b3de88b8314131c4c1e3a24e47a99d32d013a2ac225bc2655a1b288759a11e2ff19fdb2cfc383b379e791a227212ddaace81bf3470b033a87510"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyglobby@0.2.16",
+      "name": "tinyglobby",
+      "version": "0.2.16",
+      "purl": "pkg:npm/tinyglobby@0.2.16",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a67f7d561a0009847c9c51e1c6a8b1faebec6d78a77806ac5a6e688d7a0df311302b929ddff4eb84d9f5c01cae0f9d94c5644bcbca6efa444c9e2122e84abd66"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "purl": "pkg:npm/tinyglobby@0.2.17",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c1747f758a5ca8a99f5a911d66388a24ec023459dd0f40cc9eb5bf7188d51adb449017d581c2c51e836b963e3b9a339589cf72c8dbbae5a96c805e0d4324dada"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyrainbow@3.2.0",
+      "name": "tinyrainbow",
+      "version": "3.2.0",
+      "purl": "pkg:npm/tinyrainbow@3.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2e03b70fdc99263029522b947e5f62140c2bb5a5f8fa5a24df0248aadb46a0a08795652a1ea6d0a67c427fcd8bf058e02ac878886a3bf21a89c202fc17a4e8d8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/toidentifier@1.0.1",
+      "name": "toidentifier",
+      "version": "1.0.1",
+      "purl": "pkg:npm/toidentifier@1.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a39b123ca12483f0c840d987e37574fee7ab2eba7355e764521f2d18dbda797a5fa6ec2329e9e54a8c7fd8efc14e5654b447be246eece58844cfad3c3e500744"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tsx@4.23.15",
+      "name": "tsx",
+      "version": "4.23.15",
+      "purl": "pkg:npm/tsx@4.23.15",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6227b1d4ebe7f33db13e9396724222cac575492c91318f4190b17efaad322a20f10aa461a2c29f320de36a72a488b07067973f62bca5a0ac0665cac49adc312b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/type-is@2.0.1",
+      "name": "type-is",
+      "version": "2.0.1",
+      "purl": "pkg:npm/type-is@2.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "399b3a82c8c5e2f329df6aab09b8954a4ac5997b46fc0661637b7488032b30188067257da002ed5cef21b2b1db31717dc7a2f782b945bb05b6a00cfb71abfe1b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/type-is@2.1.0",
+      "name": "type-is",
+      "version": "2.1.0",
+      "purl": "pkg:npm/type-is@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7da607c346a705b73f916177cc54c49f14853801945fd1856ce06d86f0dd2ec22512858e14eb52d3380289063022c90bf6219764bde40170fc3a86781a63004c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typedoc@0.28.20",
+      "name": "typedoc",
+      "version": "0.28.20",
+      "purl": "pkg:npm/typedoc@0.28.20",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b922aa921f02af8f2f9659c4cbe8dd68080e791e98f900815bbbac814b0a8fb80911f47bb2dc3d53f7c4e3d2c19e3dad3d128f63473410125259ef40a699a996"
+        }
+      ],
+      "properties": [
+        {
+          "name": "foundryvtt-mcp:bun:patch",
+          "value": "patches/typedoc@0.28.20.patch"
+        },
+        {
+          "name": "foundryvtt-mcp:bun:patch-sha256",
+          "value": "73d63871962ddc1d43e9030cdc04f700d373a826bbe21aa9a431af6745aa181b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typescript@6.0.3",
+      "name": "typescript",
+      "version": "6.0.3",
+      "purl": "pkg:npm/typescript@6.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cb64efbb14993c3c906a490544f6472859be28a56a222b1d83dfc26709bd7edbca5cb3fc3515a3dfcfce0e335baf8dd2b285ea36e022b047f519d0b1a9671d07"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/uc.micro@2.1.0",
+      "name": "uc.micro",
+      "version": "2.1.0",
+      "purl": "pkg:npm/uc.micro@2.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0110c99a986676f524e86970ef2f434366c590a047c101cb8b696c687e8f3e6cff29af6c14e06c065ba8ce10e5b569a7bfdbbf705e91b7cef39d14cf57eca9fc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/undici-types@8.9.0",
+      "name": "undici-types",
+      "version": "8.9.0",
+      "purl": "pkg:npm/undici-types@8.9.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2930f2453617f2c5a629702290f1c74b273adc244f11331cb728ca16ea5c0ba3812d74f7c6c3747bd685ee6fa6217bad156a545ee79db68c06ee22cece9d2442"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/unpipe@1.0.0",
+      "name": "unpipe",
+      "version": "1.0.0",
+      "purl": "pkg:npm/unpipe@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a63cb66d8852b2e7f05a52b03dcfa5ddc37bfb0b8994aeaecf461d2443a54036e5ea3a3f6253e2e266fc6a0524542f0117b57c36ecdec8f36a464b00de1ced29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vary@1.1.2",
+      "name": "vary",
+      "version": "1.1.2",
+      "purl": "pkg:npm/vary@1.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04d19b58b7ddd1e50f69b8645d4566d23f2ebaf444c93879a2f45afddca8c3f06a01b649c82fb97d4f88cd03b39802b362a6110084a8461750af778867f3d7aa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vite@7.3.7",
+      "name": "vite",
+      "version": "7.3.7",
+      "purl": "pkg:npm/vite@7.3.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0071334ce44c6e2effeda5e9ef0eca679f8309475278bb09cf482b63cc47a5cf431dd61bd2f42ee83a897e6dad3b0de00c4c4d80f8272535f133ab326051da08"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vitest@5.1.1",
+      "name": "vitest",
+      "version": "5.1.1",
+      "purl": "pkg:npm/vitest@5.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b6b566cd414e4ab68265c237b9920c0f916a061e1ab45902fd7b893ff214eeab7241acb4142b3721afb4422436249c06c961bfc6b701a0935e976f8eee4119d2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/which@2.0.2",
+      "name": "which",
+      "version": "2.0.2",
+      "purl": "pkg:npm/which@2.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04b2374e5d535b73ef97bd25df2ab763ae22f9ac29c17aac181616924a8cb676d782b303fb28fbae15b492e103c7325a6171a3116e6881aa4a34c10a34c8e26c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/why-is-node-running@3.2.1",
+      "name": "why-is-node-running",
+      "version": "3.2.1",
+      "purl": "pkg:npm/why-is-node-running@3.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4dbd85521078bd4b064257d2aae40b62402992e3c01505c6173c562871ee995cf674af97d51526fc79c80f8f937c819827591373039a0a4fdbb9808426be988d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/wrappy@1.0.2",
+      "name": "wrappy",
+      "version": "1.0.2",
+      "purl": "pkg:npm/wrappy@1.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9784a9fc346c7a8afdc0be84bd5dbe4ee427eb774c90f8d9feca7d5e48214c46d5f4a94f4b5c54b19deeeff2103b8c31b5c141e1b82940f45c477402bdeccf71"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ws@8.23.0",
+      "name": "ws",
+      "version": "8.23.0",
+      "purl": "pkg:npm/ws@8.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c029265fc40c3ab2a380ef075b65b20db4d219eaa4a1cc600f34bd891efdac401ec6dcbaff6ab38a5c77020f13a9ff72928a778ab2ca95ed0cb559f9aa3567a1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/xmlhttprequest-ssl@2.1.2",
+      "name": "xmlhttprequest-ssl",
+      "version": "2.1.2",
+      "purl": "pkg:npm/xmlhttprequest-ssl@2.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4c453e9c95545270380982452ef2b95fd00e787e0abc3be121f9b4bd5d4669046d7219c6d2180ae69f21c3fc63bfc72e9d6602b223c2483cce6cfca1130ab729"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/yaml@2.9.0",
+      "name": "yaml",
+      "version": "2.9.0",
+      "purl": "pkg:npm/yaml@2.9.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d80be1357de66fccdde99cbb20d4ed4a9975175e475ba5a7aa3d2cad696428b729625fe03083098b2b86ab629e236605c543e376507edcb735d2c78c2ed2f870"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/yaml@2.9.1",
+      "name": "yaml",
+      "version": "2.9.1",
+      "purl": "pkg:npm/yaml@2.9.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dcdc4df3eefc39dcdb4fb0bf5a31acc9f3c0b4968ddc5343b16c6fed8ee6703b13fe83a6816f01a72410145067bd91378fd63649dcf550b14b7b32fb11bdb217"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/zod-to-json-schema@3.25.2",
+      "name": "zod-to-json-schema",
+      "version": "3.25.2",
+      "purl": "pkg:npm/zod-to-json-schema@3.25.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3bf3e07e7a53d712920de4184827d12391b2de13dff7598a543b982d41d924c883169b6f3f8d4c4a75a87e6f1d9c29b4db9e9935f64833b0d2cee48c0059e31c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/zod@4.6.7",
+      "name": "zod",
+      "version": "4.6.7",
+      "purl": "pkg:npm/zod@4.6.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/foundryvtt-mcp@1.5.3",
+      "dependsOn": [
+        "pkg:npm/%40biomejs/biome@2.6.8",
+        "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
+        "pkg:npm/%40playwright/test@1.65.1",
+        "pkg:npm/%40types/node@26.6.6",
+        "pkg:npm/%40vitest/coverage-v8@5.1.1",
+        "pkg:npm/ajv@8.20.0",
+        "pkg:npm/axios@1.21.1",
+        "pkg:npm/dotenv@18.0.10",
+        "pkg:npm/husky@9.1.7",
+        "pkg:npm/lint-staged@17.6.2",
+        "pkg:npm/parse5@8.1.1",
+        "pkg:npm/rimraf@6.1.4",
+        "pkg:npm/socket.io-client@4.8.4",
+        "pkg:npm/tsx@4.23.15",
+        "pkg:npm/typedoc@0.28.20",
+        "pkg:npm/typescript@6.0.3",
+        "pkg:npm/vitest@5.1.1",
+        "pkg:npm/zod@4.6.7"
+      ]
+    }
+  ]
+}
