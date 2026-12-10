@@ -14,7 +14,7 @@
     "properties": [
       {
         "name": "foundryvtt-mcp:bun:lockfile-sha256",
-        "value": "f06ac12fce49d3dd8d17d8dca4797eed09830a0ccc05067a9c25bf5670bc47d8"
+        "value": "5d2f61147d214e25fe361d826851075135019a75b807995c8210339ea84ef8c5"
       }
     ]
   },
@@ -2262,14 +2262,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/cross-spawn@7.0.6",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.1",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "version": "7.1.1",
+      "purl": "pkg:npm/cross-spawn@7.1.1",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+          "content": "e42d5fe4424f93a319709411996adfbfc4f9568fbd1ff38865338976b4c06659900de31d999c4c403e881c9324be6176e7749a8db0ef27c507272df18e3f6dc8"
         }
       ]
     },
@@ -4124,14 +4124,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ws@8.21.0",
+      "bom-ref": "pkg:npm/ws@8.23.0",
       "name": "ws",
-      "version": "8.21.0",
-      "purl": "pkg:npm/ws@8.21.0",
+      "version": "8.23.0",
+      "purl": "pkg:npm/ws@8.23.0",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "56ca76f1bec345c8a6150bebaaed967a4df3d626310c25aa1d807c42c9e4fd2e117da090ccf18fc8136e563255ddc77a5222ad52da7ab0d33bee05afcdc087fa"
+          "content": "c029265fc40c3ab2a380ef075b65b20db4d219eaa4a1cc600f34bd891efdac401ec6dcbaff6ab38a5c77020f13a9ff72928a778ab2ca95ed0cb559f9aa3567a1"
         }
       ]
     },
