@@ -1,6 +1,29 @@
 {
   "release-type": "node",
   "packages": {
-    ".": {}
+    ".": {
+      "extra-files": [
+        {
+          "type": "json",
+          "path": "sbom.cdx.json",
+          "jsonpath": "$.metadata.component.version"
+        },
+        {
+          "type": "json",
+          "path": "sbom.cdx.json",
+          "jsonpath": "$.metadata.component['bom-ref']"
+        },
+        {
+          "type": "json",
+          "path": "sbom.cdx.json",
+          "jsonpath": "$.metadata.component.purl"
+        },
+        {
+          "type": "json",
+          "path": "sbom.cdx.json",
+          "jsonpath": "$.dependencies[0].ref"
+        }
+      ]
+    }
   }
 }

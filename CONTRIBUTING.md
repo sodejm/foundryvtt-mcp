@@ -27,6 +27,10 @@ regenerates the expected content in memory and fails if the file is missing or
 stale, if the manifest and lockfile disagree, or if an unsupported package
 source appears.
 
+Release Please updates the application version and its references in the SBOM
+when it opens a release pull request. The same freshness check verifies that
+the release candidate matches the lockfile and all Bun patches.
+
 The CycloneDX 1.6 file inventories the distinct npm packages and versions
 resolved by `bun.lock`, including runtime, development, transitive, and
 platform-specific optional packages. It records direct application edges.

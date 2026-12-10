@@ -106,6 +106,26 @@ test('detects changes to locked versions, patch contents, and application versio
   expect(run('--check').status).toBe(1);
 });
 
+test('release-please updates each application version field in the generated SBOM', () => {
+  const config = JSON.parse(readFileSync(new URL('../release-please-config.json', import.meta.url)));
+  const versionPaths = config.packages['.']['extra-files']
+    .filter(({ type, path }) => type === 'json' && path === 'sbom.cdx.json')
+    .map(({ jsonpath }) => jsonpath);
+  expect(versionPaths).toEqual([
+    '$.metadata.component.version',
+    "$.metadata.component['bom-ref']",
+    '$.metadata.component.purl',
+    '$.dependencies[0].ref',
+  ]);
+  expect(run().status).toBe(0);
+  const { metadata, dependencies } = JSON.parse(readBom());
+  const purl = `pkg:npm/${manifest.name}@${manifest.version}`;
+  expect(metadata.component.version).toBe(manifest.version);
+  expect(metadata.component['bom-ref']).toBe(purl);
+  expect(metadata.component.purl).toBe(purl);
+  expect(dependencies[0].ref).toBe(purl);
+});
+
 test('rejects a manifest dependency missing from the lockfile', () => {
   manifest.devDependencies = { 'new-package': '^1.0.0' };
   writeInputs();
